@@ -97,7 +97,7 @@ fetch("films.json")
                 maintainAspectRatio: true,
                 plugins: {
                     tooltip: {
-                        enabled: false
+                        enabled: true
                     }
                 }
             }
@@ -140,7 +140,7 @@ fetch("films.json")
                 maintainAspectRatio: true,
                 plugins: {
                     tooltip: {
-                        enabled: false
+                        enabled: true
                     }
                 }
             }
