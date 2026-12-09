@@ -1,0 +1,13 @@
+[
+  { "id": 1, "titre": "Le Fabuleux Destin d'Amélie Poulain", "annee": 2001, "genre": "Comédie", "duree": 122, "note": 4.5 },
+  { "id": 2, "titre": "Intouchables", "annee": 2011, "genre": "Comédie", "duree": 112, "note": 4.6 },
+  { "id": 3, "titre": "Le Roi Lion", "annee": 1994, "genre": "Animation", "duree": 88, "note": 4.7 },
+  { "id": 4, "titre": "Matrix", "annee": 1999, "genre": "Science-fiction", "duree": 136, "note": 4.4 },
+  { "id": 5, "titre": "Interstellar", "annee": 2014, "genre": "Science-fiction", "duree": 169, "note": 4.6 },
+  { "id": 6, "titre": "Titanic", "annee": 1997, "genre": "Drame", "duree": 194, "note": 4.2 },
+  { "id": 7, "titre": "Vice-Versa", "annee": 2015, "genre": "Animation", "duree": 95, "note": 4.3 },
+  { "id": 8, "titre": "Les Choristes", "annee": 2004, "genre": "Drame", "duree": 97, "note": 4.1 },
+  { "id": 9, "titre": "Test", "annee": 2020, "genre": "Drame", "duree": 87, "note": 4}
+]
+
+

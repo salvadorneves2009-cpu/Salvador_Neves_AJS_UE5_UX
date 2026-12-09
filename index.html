@@ -1,34 +1,118 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Activite 4</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css">
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 30px;
-        }
 
-        .zone {
-            max-width: 700px;
-        }
-    </style>
+    <title>Ma bibliothèque</title>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css">
 </head>
 
 <body>
-    <h1>Livres</h1>
-    <div id="image-gallery" class="row"></div>
-    <button id="btn-filtre">Filtre</button>
 
 
-    <!-- dans index.html -->
-    <canvas id="graphique"></canvas>
+    <nav class="navbar navbar-dark bg-dark">
+
+        <a class="navbar-brand" href="#">Ma bibliothèque</a>
+
+        <div>
+            <button id="btn-accueil" class="btn btn-outline-light">
+                Accueil
+            </button>
+
+            <button id="btn-livres" class="btn btn-outline-light">
+                Livres
+            </button>
+        </div>
+
+    </nav>
+
+
+    <div class="container mt-4">
+
+
+        <section id="accueil">
+
+            <h2>Tableau de bord</h2>
+
+            <div class="row">
+
+                <div class="col-md-6 mb-4">
+
+                    <div class="card">
+                        <div class="card-body">
+
+                            <h5>Ventes par mois</h5>
+
+                            <p>110 ventes ce mois</p>
+
+                            <canvas id="graphiqueVentes" height="200"></canvas>
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-6 mb-4">
+
+                    <div class="card">
+                        <div class="card-body">
+
+                            <h5>Nombre de commandes par catégorie</h5>
+
+                            <p id="totalFilms">Chargement...</p>
+
+                            <canvas id="graphiqueCategories" height="200"></canvas>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+     
+        <section id="livres" style="display: none;">
+
+            <h2>Nos films</h2>
+
+            <div class="mb-3">
+
+                <button id="btn-tous" class="btn btn-primary">
+                    Tous
+                </button>
+
+                <button id="btn-recents" class="btn btn-secondary">
+                    Après 2000
+                </button>
+
+                <button id="btn-recents2" class="btn btn-secondary">
+                    Après 2001
+                </button>
+
+            </div>
+
+            <div id="liste" class="row"></div>
+
+        </section>
+
+
+        <p id="erreur" class="text-danger"></p>
+
+    </div>
+
+
+
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
     <script src="script.js"></script>
-</body>
 
+</body>
 </html>
