@@ -24,7 +24,7 @@ fetch("livres.json")
         return reponse.json();
     })
     .then(function (livres) {
-        
+
         afficherLivres(livres);
 
         const btnFiltre = document.getElementById("btn-filtre");
@@ -35,3 +35,16 @@ fetch("livres.json")
             afficherLivres(livresRoman);
         });
     });
+
+
+const zone = document.getElementById("graphique");
+new Chart(zone, {
+    type: "bar",
+    data: {
+        labels: ["Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi"],
+        datasets: [{
+            label: "Visiteurs du site",
+            data: [12, 19, 7, 15, 10],
+        }],
+    },
+});
