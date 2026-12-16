@@ -79,6 +79,10 @@ fetch("films.json")
             livres.style.display = "block";
         });
 
+        document.getElementById("btn-demande").addEventListener("click", function () {
+            window.location.href = "demande.html";
+        });
+
         new Chart(document.getElementById("graphiqueVentes"), {
 
             type: "bar",
