@@ -4,35 +4,39 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Demande</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css">
 </head>
 <body>
     <header>
-    <nav aria-label="Navigation principale">
-      <ul>
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="demande.html" aria-current="page">Demande</a></li>
-      </ul>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark" aria-label="Navigation principale">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">AJS-UX</a>
+        <div class="navbar-nav">
+          <a class="nav-link" href="index.html">Accueil</a>
+          <a class="nav-link active" aria-current="page" href="demande.html">Demande</a>
+        </div>
+      </div>
     </nav>
   </header>
 
-  <main>
-    <h1>Formulaire de demande</h1>
+  <main class="container py-4">
+    <h1 class="mb-4">Formulaire de demande</h1>
 
-    <form id="form-demande" novalidate>
-      <div>
-        <label for="titre">Titre</label>
-        <input type="text" id="titre" name="titre" required minlength="2">
+    <form id="form-demande" class="card card-body shadow-sm mb-3" novalidate>
+      <div class="mb-3">
+        <label for="titre" class="form-label">Titre</label>
+        <input type="text" class="form-control" id="titre" name="titre" required minlength="2">
       </div>
 
-      <div>
-        <label for="annee">Année</label>
-        <input type="number" id="annee" name="annee" required min="1900" max="2027">
+      <div class="mb-3">
+        <label for="annee" class="form-label">Année</label>
+        <input type="number" class="form-control" id="annee" name="annee" required min="1900" max="2027">
       </div>
 
-      <div>
-        <label for="categorie">Catégorie</label>
-        <select id="categorie" name="categorie" required>
-          <option value=""> Choisir une catégorie </option>
+      <div class="mb-3">
+        <label for="categorie" class="form-label">Catégorie</label>
+        <select class="form-select" id="categorie" name="categorie" required>
+          <option value="" hidden="true"> Choisir une catégorie </option>
           <option value="Romans">Romans</option>
           <option value="BD">BD</option>
           <option value="Jeunesse">Jeunesse</option>
@@ -40,15 +44,17 @@
         </select>
       </div>
 
-      <div>
-        <label for="budget">Budget (CHF)</label>
-        <input type="number" id="budget" name="budget" required min="1" step="any">
+      <div class="mb-3">
+        <label for="budget" class="form-label">Budget</label>
+        <input type="number" class="form-control" id="budget" name="budget" required min="1" step="any">
       </div>
 
-      <button type="submit">Envoyer la demande</button>
+      <button type="submit" class="btn btn-primary">Envoyer la demande</button>
     </form>
 
-    <div id="message" role="alert" aria-live="polite"></div>
+    <div id="message" class="mt-3" role="alert" aria-live="polite"></div>
   </main>
+
+  <script src="demande.js"></script>
 </body>
 </html>
