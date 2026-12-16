@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demande</title>
+</head>
+<body>
+    <header>
+    <nav aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="demande.html" aria-current="page">Demande</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Formulaire de demande</h1>
+
+    <form id="form-demande" novalidate>
+      <div>
+        <label for="titre">Titre</label>
+        <input type="text" id="titre" name="titre" required minlength="2">
+      </div>
+
+      <div>
+        <label for="annee">Année</label>
+        <input type="number" id="annee" name="annee" required min="1900" max="2027">
+      </div>
+
+      <div>
+        <label for="categorie">Catégorie</label>
+        <select id="categorie" name="categorie" required>
+          <option value=""> Choisir une catégorie </option>
+          <option value="Romans">Romans</option>
+          <option value="BD">BD</option>
+          <option value="Jeunesse">Jeunesse</option>
+          <option value="Papeterie">Papeterie</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="budget">Budget (CHF)</label>
+        <input type="number" id="budget" name="budget" required min="1" step="any">
+      </div>
+
+      <button type="submit">Envoyer la demande</button>
+    </form>
+
+    <div id="message" role="alert" aria-live="polite"></div>
+  </main>
+</body>
+</html>
