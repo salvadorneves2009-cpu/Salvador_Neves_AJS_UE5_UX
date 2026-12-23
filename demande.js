@@ -41,6 +41,7 @@ form.addEventListener("submit", function (event) {
         for (let i = 0; i < erreurs.length; i++) {
             texteErreur = texteErreur + erreurs[i] + "<br>";
         }
+        message.style.color = "red";
         message.innerHTML = texteErreur;
         return;
     }
