@@ -6,8 +6,8 @@
   { "id": 5, "titre": "Interstellar", "annee": 2014, "genre": "Science-fiction", "duree": 169, "note": 4.6 },
   { "id": 6, "titre": "Titanic", "annee": 1997, "genre": "Drame", "duree": 194, "note": 4.2 },
   { "id": 7, "titre": "Vice-Versa", "annee": 2015, "genre": "Animation", "duree": 95, "note": 4.3 },
-  { "id": 8, "titre": "Les Choristes", "annee": 2004, "genre": "Drame", "duree": 97, "note": 4.1 },
-  { "id": 9, "titre": "Test", "annee": 2020, "genre": "Drame", "duree": 87, "note": 4}
+  { "id": 8, "titre": "Les Choristes", "annee": 2004, "genre": "Drame", "duree": 97, "note": 4.1 }
+  
 ]
 
 
